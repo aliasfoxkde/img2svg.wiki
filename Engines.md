@@ -50,3 +50,7 @@ npm run check:wasm-parity  # against an already running server on port 3000
 This compares every sample through both Node engines and exits non-zero when an
 engine errors or output dimensions disagree. Pass `--resolution`, `--colors`, or
 explicit file paths after `--` to narrow the run.
+
+---
+
+**Navigation:** [Home](https://github.com/aliasfoxkde/img2svg/wiki/Home) · [Getting started](https://github.com/aliasfoxkde/img2svg/wiki/Getting-Started) · [Usage](https://github.com/aliasfoxkde/img2svg/wiki/Usage) · [Engines](https://github.com/aliasfoxkde/img2svg/wiki/Engines) · [Development](https://github.com/aliasfoxkde/img2svg/wiki/Development) · [FAQ](https://github.com/aliasfoxkde/img2svg/wiki/FAQ) · [Source](https://github.com/aliasfoxkde/img2svg) · [Live demo](https://aliasfoxkde.github.io/img2svg)

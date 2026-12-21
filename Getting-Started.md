@@ -51,3 +51,7 @@ npx wrangler@4.176.0 pages dev site
 
 If a trace looks wrong, try a higher trace resolution, fewer colors, or less
 cleanup. See [Usage](https://github.com/aliasfoxkde/img2svg/wiki/Usage) for what each control does.
+
+---
+
+**Navigation:** [Home](https://github.com/aliasfoxkde/img2svg/wiki/Home) · [Getting started](https://github.com/aliasfoxkde/img2svg/wiki/Getting-Started) · [Usage](https://github.com/aliasfoxkde/img2svg/wiki/Usage) · [Engines](https://github.com/aliasfoxkde/img2svg/wiki/Engines) · [Development](https://github.com/aliasfoxkde/img2svg/wiki/Development) · [FAQ](https://github.com/aliasfoxkde/img2svg/wiki/FAQ) · [Source](https://github.com/aliasfoxkde/img2svg) · [Live demo](https://aliasfoxkde.github.io/img2svg)

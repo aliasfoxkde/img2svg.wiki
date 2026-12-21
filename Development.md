@@ -66,3 +66,7 @@ SVG (resvg), PNG, JPEG, WebP, TIFF, and GIF stay enabled. See
 Read [CONTRIBUTING.md](https://github.com/aliasfoxkde/img2svg/blob/main/.github/CONTRIBUTING.md)
 and [CODE_OF_CONDUCT.md](https://github.com/aliasfoxkde/img2svg/blob/main/.github/CODE_OF_CONDUCT.md).
 Security reports go through [SECURITY.md](https://github.com/aliasfoxkde/img2svg/blob/main/.github/SECURITY.md).
+
+---
+
+**Navigation:** [Home](https://github.com/aliasfoxkde/img2svg/wiki/Home) · [Getting started](https://github.com/aliasfoxkde/img2svg/wiki/Getting-Started) · [Usage](https://github.com/aliasfoxkde/img2svg/wiki/Usage) · [Engines](https://github.com/aliasfoxkde/img2svg/wiki/Engines) · [Development](https://github.com/aliasfoxkde/img2svg/wiki/Development) · [FAQ](https://github.com/aliasfoxkde/img2svg/wiki/FAQ) · [Source](https://github.com/aliasfoxkde/img2svg) · [Live demo](https://aliasfoxkde.github.io/img2svg)
