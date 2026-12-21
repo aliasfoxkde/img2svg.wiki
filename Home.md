@@ -8,6 +8,10 @@ back into an editable vector file. Everything runs on your device.
 - Source: [github.com/aliasfoxkde/img2svg](https://github.com/aliasfoxkde/img2svg)
 
 ## Pages
+- [Architecture](https://github.com/aliasfoxkde/img2svg/wiki/Architecture): pipeline, crates, and design decisions.
+- [Samples](https://github.com/aliasfoxkde/img2svg/wiki/Samples): sample gallery and recommended settings.
+- [Troubleshooting](https://github.com/aliasfoxkde/img2svg/wiki/Troubleshooting): common issues and fixes.
+- [Release process](https://github.com/aliasfoxkde/img2svg/wiki/Release-Process): versioning, tagging, and deployment.
 
 - [Getting started](https://github.com/aliasfoxkde/img2svg/wiki/Getting-Started): run the browser app or the local dashboard.
 - [Using the app](https://github.com/aliasfoxkde/img2svg/wiki/Usage): presets, controls, engines, exports, history.
